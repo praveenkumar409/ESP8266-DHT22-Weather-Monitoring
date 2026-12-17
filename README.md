@@ -42,7 +42,7 @@ If you are using a bare 4-pin DHT22 sensor rather than a 3-pin module, identify 
 2. Install these libraries using Library Manager:
    - **DHT sensor library** by Adafruit
    - **Adafruit Unified Sensor**
-3. Open `Code/Weather_Monitoring.ino`.
+3. Open `Weather_Monitoring.ino`.
 4. Replace the three placeholders near the top of the sketch:
    - `YOUR_WIFI_NAME`
    - `YOUR_WIFI_PASSWORD`
