@@ -71,24 +71,20 @@ ESP8266-DHT22-Weather-Monitoring/
 ├── README.md
 └── LICENSE
 ```
-Project Output
 
-Temperature Monitoring
+## Project Output
 
-"ThingSpeak Temperature Dashboard" (thingspeak_temperature.jpg)
+### Temperature Monitoring
+![Temperature Dashboard](https://raw.githubusercontent.com/praveenkumar409/ESP8266-DHT22-Weather-Monitoring/main/thingspeak_temperature.jpg)
 
-Humidity Monitoring
+### Humidity Monitoring
+![Humidity Dashboard](./thingspeak_humidity.jpg)
 
-"ThingSpeak Humidity Dashboard" (thingspeak_humidity.jpg)
+### Temperature and Humidity Heatmap
+![Weather Heatmap](./thingspeak_temperature_humidity_heatmap.jpg)
 
-Temperature and Humidity Visualization
-
-"ThingSpeak Temperature Humidity Heatmap" (thingspeak_temperature_humidity_heatmap.jpg)
-
-Temperature-Humidity Correlation
-
-"ThingSpeak Correlation Dashboard" (thingspeak_temoerature_humidity_correlation.jpg)
-
+### Temperature-Humidity Correlation
+![Correlation Dashboard](./thingspeak_temoerature_humidity_correlation.jpg)
 ## Project Status
 
 The hardware and cloud data transmission were tested. The ESP8266 connected to Wi-Fi, the DHT22 produced temperature and humidity readings, and ThingSpeak returned HTTP **200 OK** with a non-zero entry ID during testing.
