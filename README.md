@@ -66,8 +66,7 @@ The sketch uses a 20-second update interval. ThingSpeak's free service generally
 
 ```text
 ESP8266-DHT22-Weather-Monitoring/
-├── Code/
-│   └── Weather_Monitoring.ino
+├── Weather_Monitoring.ino
 ├── README.md
 └── LICENSE
 ```
@@ -83,13 +82,13 @@ The hardware and cloud data transmission were tested. The ESP8266 connected to W
 ![Temperature Dashboard](https://raw.githubusercontent.com/praveenkumar409/ESP8266-DHT22-Weather-Monitoring/main/thingspeak_temperature.jpg)
 
 ### Humidity Monitoring
-![Humidity Dashboard](./thingspeak_humidity.jpg)
+![Humidity Dashboard](https://raw.githubusercontent.com/praveenkumar409/ESP8266-DHT22-Weather-Monitoring/main/thingspeak_humidity.jpg)
 
 ### Temperature and Humidity Heatmap
-![Weather Heatmap](./thingspeak_temperature_humidity_heatmap.jpg)
+![Weather Heatmap](https://raw.githubusercontent.com/praveenkumar409/ESP8266-DHT22-Weather-Monitoring/main/thingspeak_temperature_humidity_heatmap.jpg)
 
 ### Temperature-Humidity Correlation
-![Correlation Dashboard](./thingspeak_temoerature_humidity_correlation.jpg)
+![Correlation Dashboard](https://raw.githubusercontent.com/praveenkumar409/ESP8266-DHT22-Weather-Monitoring/main/thingspeak_temoerature_humidity_correlation.jpg)
 ## Future Improvements
 
 - Add an LCD or OLED to display live readings locally.
