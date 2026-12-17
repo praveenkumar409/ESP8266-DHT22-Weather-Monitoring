@@ -71,6 +71,23 @@ ESP8266-DHT22-Weather-Monitoring/
 ├── README.md
 └── LICENSE
 ```
+Project Output
+
+Temperature Monitoring
+
+"ThingSpeak Temperature Dashboard" (thingspeak_temperature.jpg)
+
+Humidity Monitoring
+
+"ThingSpeak Humidity Dashboard" (thingspeak_humidity.jpg)
+
+Temperature and Humidity Visualization
+
+"ThingSpeak Temperature Humidity Heatmap" (thingspeak_temperature_humidity_heatmap.jpg)
+
+Temperature-Humidity Correlation
+
+"ThingSpeak Correlation Dashboard" (thingspeak_temoerature_humidity_correlation.jpg)
 
 ## Project Status
 
