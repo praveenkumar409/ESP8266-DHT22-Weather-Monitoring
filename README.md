@@ -68,7 +68,11 @@ The sketch uses a 20-second update interval. ThingSpeak's free service generally
 ESP8266-DHT22-Weather-Monitoring/
 ├── Weather_Monitoring.ino
 ├── README.md
-└── LICENSE
+├── LICENSE
+├── thingspeak_temperature.jpg
+├── thingspeak_humidity.jpg
+├── thingspeak_temperature_humidity_heatmap.jpg
+└── thingspeak_temoerature_humidity_correlation.jpg
 ```
 
 
